@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Chau+Philomene+One:ital@0;1&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Chau Philomene One", sans-serif;
+}
+
+//estilizando o header o menu e a navegação
+header{
+    background-image: url("./img/banner.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 1.5rem 2rem; 
+    height: 100vh;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;;
+
+    .menu-icon{
+        color: white;
+        font-size: 2rem;
+    }
+}
+
+.nav-left{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    width: 25vw;
+
+    .btn{
+        background-color: #B72222;
+        color:#D7CBCB;
+        text-decoration: none;
+        padding: 0.6rem 1.2rem;
+    }
+
+}
+// estilizando o banner do header
+.box-banner{
+    height: 83vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+    h1{
+        font-size:7rem;
+        color:#D7CBCB;
+    }
+
+    p{
+        color:#FD1E1E;
+        font-size: 2.5rem;;
+    }
+}
+
+//estilizando a seção main texto
+
+.texto{
+    background-color:#D7CBCB;
+    font-size: 20px;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+
+//estilizando a seção main cards de imagens
+.cards{
+    background-color:#272020;
+    background-position: cover;
+    color:#FFFFFF;
+    text-align: center;
+    
+
+    .box1{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 2rem 1rem;
+    }
+
+        .box2{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 2rem 1rem;
+    }
+
+    p{
+        width: 20vw;
+        font-size: 1.2rem;
+    }
+
+    .img{
+        background: #B72222;
+        padding: 1rem;
+        
+    }
+  
+
+}
